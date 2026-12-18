@@ -27,3 +27,7 @@ __pycache__/
 target/
 dbt_packages/
 logs/
+
+# Private interview preparation documents
+png2pdf.pdf
+png2pdf (1).pdf
